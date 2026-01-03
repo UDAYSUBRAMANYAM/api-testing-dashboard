@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+body{
+      background: linear-gradient(
+    225deg,
+    #ff6a00 0%,     /* Postman orange */
+    #ff3d00 20%,    /* Postman red */
+    #1e90ff 50%,    /* React blue */
+    #00c853 100%    /* FastAPI green */
+  );
+}

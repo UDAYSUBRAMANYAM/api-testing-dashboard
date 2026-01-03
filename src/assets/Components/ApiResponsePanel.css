@@ -1,0 +1,46 @@
+.response-container {
+  margin: 16px;
+  padding: 16px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+}
+
+.response-state {
+  text-align: center;
+  opacity: 0.8;
+}
+
+.response-error {
+  color: #ff5252;
+  font-weight: 600;
+  text-align: center;
+}
+
+.response-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.status.ok {
+  color: #00e676;
+}
+
+.status.fail {
+  color: #ff5252;
+}
+
+.response-body {
+  max-height: 420px;
+  overflow: auto;
+  font-family: monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+}

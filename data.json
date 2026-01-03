@@ -1,0 +1,66 @@
+{
+  "academic_year": "2025-2026",
+  "school": "Global Academy",
+  "students": [
+    {
+      "id": "2026-STU-1023",
+      "name": "John Doe",
+      "age": 19,
+      "email": "john.doe@example.com",
+      "department": "Computer Science",
+      "gpa": 3.85,
+      "graduation_year": 2028,
+      "courses": [
+        {
+          "name": "Data Structures",
+          "grade": "A"
+        },
+        {
+          "name": "AI Foundations",
+          "grade": "B+"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "2026-STU-3045",
+      "name": "Alice Smith",
+      "age": 21,
+      "email": "alice.smith@example.org",
+      "department": "Biology",
+      "gpa": 3.45,
+      "graduation_year": 2026,
+      "courses": [
+        {
+          "name": "Genetics",
+          "grade": "A-"
+        },
+        {
+          "name": "Microbiology",
+          "grade": "B"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": "2026-STU-5021",
+      "name": "Jackson Reed",
+      "age": 20,
+      "email": "j.reed@example.edu",
+      "department": "Physics",
+      "gpa": 4,
+      "graduation_year": 2027,
+      "courses": [
+        {
+          "name": "Quantum Mechanics",
+          "grade": "A"
+        },
+        {
+          "name": "Electromagnetism",
+          "grade": "A"
+        }
+      ],
+      "active": false
+    }
+  ]
+}
