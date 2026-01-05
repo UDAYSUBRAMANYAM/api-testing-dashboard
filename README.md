@@ -1,16 +1,39 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+# 📘 README 2 — **API Testing Dashboard**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👉 Repo: `api-testing-dashboard`
 
-## React Compiler
+```md
+# API Testing Dashboard
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A lightweight web dashboard for testing and validating REST API endpoints through a clean and user-friendly interface.
 
-## Expanding the ESLint configuration
+## 🔗 Live Demo
+https://udaysubramanyam.github.io/api-testing-dashboard/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Overview
+This project was built to simplify API testing by allowing users to send requests, inspect responses, and verify status codes without relying on external tools.
+
+## ✨ Features
+- Send HTTP requests to REST endpoints
+- View response data and status codes
+- Simple and structured UI for easy debugging
+- Client-side API testing using fetch
+
+## 🧠 Development Notes
+- This project was built as part of hands-on frontend learning and experimentation.
+- AI-assisted development tools (such as GPT-based systems) were used to accelerate prototyping, explore solution approaches, and assist with debugging, while all core logic, validations, and final implementations were reviewed and understood manually.
+- Focused on clean UI, API integration, and practical problem-solving.
+
+
+## 🛠 Tech Stack
+- JavaScript
+- HTML
+- CSS
+
+## ⚙️ Setup & Run Locally
+```bash
+git clone https://github.com/UDAYSUBRAMANYAM/api-testing-dashboard.git
+open index.html
